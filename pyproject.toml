@@ -1,0 +1,25 @@
+[project]
+name = "boogers"
+version = "0.1.0"
+description = "blog app"
+authors = [
+    {name = "dev-Caprisunn",email = "ikpebaroselyn235@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13, <4.0"
+dependencies = [
+    "django (>=5.2.7,<6.0.0)",
+    "pillow (>=12.0.0,<13.0.0)",
+    "psycopg2 (>=2.9.11,<3.0.0)",
+    "python-dotenv (>=1.2.1,<2.0.0)",
+    "djangorestframework (>=3.16.1,<4.0.0)",
+    "python-decouple (>=3.8,<4.0)",
+    "drf-spectacular (>=0.28.0,<0.29.0)",
+    "djoser (>=2.3.3,<3.0.0)",
+
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
